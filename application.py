@@ -5,7 +5,7 @@ application = Flask(__name__)
 
 @application.route("/")
 def home():
-    return "Flask funcionando en Elastic Beanstalk - Johan v1"
+    return "Flask funcionando en Elastic Beanstalk - Johan v2"
 
 
 @application.route("/health")
